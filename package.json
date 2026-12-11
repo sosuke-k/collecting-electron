@@ -22,7 +22,7 @@
   "dependencies": {
     "jquery": "^3.4.1",
     "materialize-css": "^1.0.0-rc.2",
-    "read-excel-file": "^4.0.2"
+    "read-excel-file": "^9.3.26"
   },
   "devDependencies": {
     "electron": "^8.3.0",
